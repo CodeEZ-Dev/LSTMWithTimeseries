@@ -1,0 +1,4 @@
+.vscode/
+.venv/
+frontend/.next/
+frontend/node_modules/
